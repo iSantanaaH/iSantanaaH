@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Micael Santana 👋</h1>
-<h3 align="center">Senior Fullstack Software Engineer & Distributed Systems Architect</h3>
+<h3 align="center">Fullstack Software Engineer & Distributed Systems Architect</h3>
 
 <p align="center">
   <a href="https://micaelsantana-dev.vercel.app" target="_blank"><b>🌐 Portfolio</b></a> •
@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 
-I'm a **Senior Fullstack Software Engineer** with around **6 years of experience** specializing in designing and building resilient, high-throughput distributed systems, cloud-native microservices, and enterprise web platforms.
+I'm a **Fullstack Software Engineer** with around **6 years of experience** specializing in designing and building resilient, high-throughput distributed systems, cloud-native microservices, and enterprise web platforms.
 
 - 💡 **Core Engineering Focus:** High-performance backend architectures (**Java**, **Quarkus**, **Spring Boot**), reactive event-driven messaging (**RabbitMQ**), identity & access governance (**Keycloak IAM**), and modern web platforms (**Angular Workspace**).
 - 🏗️ **Architecture & Design:** Multi-tenant SaaS architectures, domain-driven design (DDD), offline-first POS synchronization (IndexedDB), and GraalVM native images for optimized memory footprints and instant startup times.
